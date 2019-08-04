@@ -15,7 +15,7 @@ Variablen und Konstanten
 
 Setup mit Aufbau des AccessPoints und Modeminitialisierung
 Loop für jeden Request
-     Http-Request vom Endgerät empfangen (Achtung 192.168.4.1:8083 voranstellen!)
-     Request in Server und Page parsen
-     Request an Moden senden 
-     Antwort gleich an das Endgerät zurücksenden 
+* Http-Request vom Endgerät empfangen (Achtung 192.168.4.1:8083 voranstellen!)
+* Request in Server und Page parsen
+* Request an Moden senden
+* Antwort gleich an das Endgerät zurücksenden 
